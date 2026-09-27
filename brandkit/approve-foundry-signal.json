@@ -1,0 +1,33 @@
+{
+  "approval_summary": "User selected Foundry Signal by replying: Foundry Signal.",
+  "palette": {
+    "colors": [
+      {
+        "hex": "#111820",
+        "name": "Foundry Graphite",
+        "role": "text"
+      },
+      {
+        "hex": "#F3F1EB",
+        "name": "Mineral Canvas",
+        "role": "background"
+      },
+      {
+        "hex": "#2563EB",
+        "name": "Signal Cobalt",
+        "role": "primary"
+      },
+      {
+        "hex": "#77828F",
+        "name": "Machine Steel",
+        "role": "support"
+      },
+      {
+        "hex": "#D99A2B",
+        "name": "Inspection Amber",
+        "role": "accent"
+      }
+    ],
+    "gradients": []
+  }
+}

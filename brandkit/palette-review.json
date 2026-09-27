@@ -1,0 +1,109 @@
+{
+  "reviews": [
+    {
+      "stage": "palette",
+      "name": "Foundry Signal",
+      "premise": "A mineral-white operating surface framed by graphite structure and a precise cobalt signal, preserving INDUSTRIA's calm product DNA while giving the public brand a sharper spatial identity.",
+      "keywords": ["precise", "architectural", "operational"],
+      "palette": [
+        {
+          "hex": "#111820",
+          "name": "Foundry Graphite"
+        },
+        {
+          "hex": "#F3F1EB",
+          "name": "Mineral Canvas"
+        },
+        {
+          "hex": "#2563EB",
+          "name": "Signal Cobalt"
+        },
+        {
+          "hex": "#77828F",
+          "name": "Machine Steel"
+        },
+        {
+          "hex": "#D99A2B",
+          "name": "Inspection Amber"
+        }
+      ],
+      "logo_ideas": [
+        "An I-shaped spatial datum built from three aligned factory-plan planes",
+        "A compact abstract portal formed by a floor grid folding into a vertical twin",
+        "A modular INDUSTRIA monogram with one cobalt coordinate acting as the live signal"
+      ],
+      "background_color": "#F3F1EB",
+      "text_color": "#111820"
+    },
+    {
+      "stage": "palette",
+      "name": "Blueprint Depth",
+      "premise": "A deep engineering-blue foundation with limestone contrast and controlled cyan telemetry, emphasizing the Digital Twin as an intelligent spatial instrument rather than a conventional dashboard.",
+      "keywords": ["spatial", "intelligent", "engineered"],
+      "palette": [
+        {
+          "hex": "#0B2239",
+          "name": "Blueprint Navy"
+        },
+        {
+          "hex": "#F5F1E8",
+          "name": "Limestone"
+        },
+        {
+          "hex": "#00A6C2",
+          "name": "Telemetry Cyan"
+        },
+        {
+          "hex": "#627383",
+          "name": "Structural Slate"
+        },
+        {
+          "hex": "#B96742",
+          "name": "Oxide Copper"
+        }
+      ],
+      "logo_ideas": [
+        "A perspective factory cell reduced to a distinctive open-corner silhouette",
+        "An abstract twin made from two offset isometric planes sharing one live cyan edge",
+        "An I monogram cut from negative-space coordinate lines"
+      ],
+      "background_color": "#0B2239",
+      "text_color": "#F5F1E8"
+    },
+    {
+      "stage": "palette",
+      "name": "Graphite Ember",
+      "premise": "A warm, material-led industrial system where graphite and alloy neutrals carry the interface while a focused ember accent communicates decisive action on the factory floor.",
+      "keywords": ["material", "confident", "decisive"],
+      "palette": [
+        {
+          "hex": "#171A1E",
+          "name": "Carbon Graphite"
+        },
+        {
+          "hex": "#F6F2EA",
+          "name": "Workshop White"
+        },
+        {
+          "hex": "#E4572E",
+          "name": "Action Ember"
+        },
+        {
+          "hex": "#9CA4AA",
+          "name": "Brushed Alloy"
+        },
+        {
+          "hex": "#477F8F",
+          "name": "Instrument Teal"
+        }
+      ],
+      "logo_ideas": [
+        "A machined I-shaped aperture with one ember face revealing depth",
+        "A compact factory-axis symbol assembled from interlocking structural bars",
+        "An abstract asset beacon defined by a solid graphite frame and one offset ember block"
+      ],
+      "background_color": "#F6F2EA",
+      "text_color": "#171A1E"
+    }
+  ]
+}

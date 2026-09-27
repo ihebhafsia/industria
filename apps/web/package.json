@@ -1,0 +1,36 @@
+{
+  "name": "@industria/web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "dev": "next dev --port 3000",
+    "lint": "eslint src --max-warnings=0",
+    "start": "next start --port 3000",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@industria/three": "workspace:*",
+    "@industria/types": "workspace:*",
+    "@industria/ui": "workspace:*",
+    "@industria/validation": "workspace:*",
+    "@tanstack/react-query": "5.101.4",
+    "geist": "1.7.2",
+    "lucide-react": "1.31.0",
+    "next": "16.3.0",
+    "react": "catalog:react19",
+    "react-dom": "catalog:react19",
+    "socket.io-client": "4.8.1"
+  },
+  "devDependencies": {
+    "@industria/config": "workspace:*",
+    "@tailwindcss/postcss": "4.3.3",
+    "@types/node": "catalog:",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "tailwindcss": "4.3.3",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  }
+}

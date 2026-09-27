@@ -1,0 +1,16 @@
+{
+  "name": "@industria/config",
+  "version": "0.1.0",
+  "private": true,
+  "files": [
+    "typescript"
+  ],
+  "exports": {
+    "./typescript/base.json": "./typescript/base.json",
+    "./typescript/nestjs.json": "./typescript/nestjs.json",
+    "./typescript/nextjs.json": "./typescript/nextjs.json",
+    "./typescript/node-library.json": "./typescript/node-library.json",
+    "./typescript/node.json": "./typescript/node.json",
+    "./typescript/react-library.json": "./typescript/react-library.json"
+  }
+}

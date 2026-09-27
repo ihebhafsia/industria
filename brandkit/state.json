@@ -1,0 +1,38 @@
+{
+  "brandbookElements": [],
+  "essentialKitApproved": false,
+  "palette": {
+    "approvalSummary": "User selected Foundry Signal by replying: Foundry Signal.",
+    "colors": [
+      {
+        "hex": "#111820",
+        "name": "Foundry Graphite",
+        "role": "text"
+      },
+      {
+        "hex": "#f3f1eb",
+        "name": "Mineral Canvas",
+        "role": "background"
+      },
+      {
+        "hex": "#2563eb",
+        "name": "Signal Cobalt",
+        "role": "primary"
+      },
+      {
+        "hex": "#77828f",
+        "name": "Machine Steel",
+        "role": "support"
+      },
+      {
+        "hex": "#d99a2b",
+        "name": "Inspection Amber",
+        "role": "accent"
+      }
+    ],
+    "gradients": [],
+    "origin": "brandkit_generated",
+    "revision": 1
+  },
+  "version": 1
+}

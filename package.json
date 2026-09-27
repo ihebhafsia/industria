@@ -1,0 +1,62 @@
+{
+  "name": "industria",
+  "version": "0.1.0",
+  "private": true,
+  "description": "INDUSTRIA intelligent 3D Digital Twin platform monorepo",
+  "license": "UNLICENSED",
+  "packageManager": "pnpm@10.28.2",
+  "engines": {
+    "node": ">=22.11.0 <23",
+    "pnpm": ">=10 <11"
+  },
+  "pnpm": {
+    "ignoredBuiltDependencies": [
+      "esbuild",
+      "unrs-resolver"
+    ],
+    "onlyBuiltDependencies": [
+      "@prisma/client",
+      "@prisma/engines",
+      "argon2",
+      "prisma"
+    ],
+    "overrides": {
+      "vite": "6.4.3"
+    }
+  },
+  "scripts": {
+    "postinstall": "pnpm --filter @industria/api db:generate",
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "test:integration": "turbo run test:integration",
+    "db:generate": "pnpm --filter @industria/api db:generate",
+    "db:validate": "pnpm --filter @industria/api db:validate",
+    "db:migrate": "pnpm --filter @industria/api db:migrate",
+    "db:migrate:deploy": "pnpm --filter @industria/api db:migrate:deploy",
+    "db:seed": "pnpm --filter @industria/api db:seed",
+    "db:reset": "pnpm --filter @industria/api db:reset",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "infra:up": "docker compose up -d",
+    "infra:down": "docker compose down",
+    "infra:check": "docker compose config --quiet",
+    "simulator": "pnpm --filter @industria/simulator simulator"
+  },
+  "devDependencies": {
+    "@next/eslint-plugin-next": "16.3.0",
+    "@types/node": "22.20.1",
+    "eslint": "9.39.5",
+    "eslint-config-prettier": "10.1.8",
+    "eslint-plugin-import-x": "4.17.1",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "prettier": "3.9.6",
+    "prettier-plugin-tailwindcss": "0.8.1",
+    "turbo": "2.10.9",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.55.0",
+    "vitest": "3.2.4"
+  }
+}

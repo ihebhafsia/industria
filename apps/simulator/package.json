@@ -1,0 +1,31 @@
+{
+  "name": "@industria/simulator",
+  "version": "0.1.0",
+  "private": true,
+  "bin": {
+    "industria-simulator": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "dev": "tsx watch src/index.ts status",
+    "lint": "eslint src --max-warnings=0",
+    "simulator": "tsx src/index.ts",
+    "start": "node dist/index.js start",
+    "status": "tsx src/index.ts status",
+    "test": "vitest run",
+    "test:integration": "vitest run --config vitest.integration.config.mts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@industria/types": "workspace:*",
+    "@industria/validation": "workspace:*",
+    "mqtt": "5.15.2"
+  },
+  "devDependencies": {
+    "@industria/config": "workspace:*",
+    "@types/node": "catalog:",
+    "tsx": "4.23.12",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  }
+}
